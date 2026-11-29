@@ -1,6 +1,10 @@
 # Vectora Operations
 
-Vectora é uma central operacional para monitoramento de câmeras, sensores de aproximação e frotas autônomas. O painel combina mapa geográfico, telemetria, incidentes, missões e auditoria em uma visão de tempo real simulada.
+Projeto desenvolvido para práticas de Segurança da Informação, com foco na análise de código-fonte, identificação de vulnerabilidades, avaliação de riscos e implementação de boas práticas de segurança no desenvolvimento de software.
+
+O Vectora é uma central operacional para monitoramento de câmeras, sensores de aproximação e frotas autônomas. A plataforma integra mapas geográficos, telemetria, gerenciamento de incidentes, missões e auditoria em um ambiente simulado de operação em tempo real.
+
+O projeto tem finalidade educacional, proporcionando um ambiente prático para investigação de falhas de segurança, análise de vulnerabilidades na arquitetura e no código-fonte, testes de segurança e implementação de soluções corretivas.
 
 ## Executar
 
